@@ -831,9 +831,8 @@
 
 .skills-core-orb {
   position: relative;
-  width: 118px;
-  height: 118px;
-  padding: 0 12px;
+  width: 108px;
+  height: 108px;
   border-radius: 50%;
   display: grid;
   place-items: center;
@@ -842,24 +841,20 @@
   box-shadow: var(--shadow-orb-silver);
 }
 
-.skills-core-orb span {
-  font-family: var(--font-sans);
-  font-size: 1.22rem;
-  font-weight: 700;
-  letter-spacing: 0.01em;
-  line-height: 1;
-  white-space: nowrap;
-  color: var(--text-primary);
+.skills-core-emblem {
+  width: 40px;
+  height: auto;
+  display: block;
+  object-fit: contain;
 }
 
 .skills-core-orb--sm {
-  width: 94px;
-  height: 94px;
-  padding: 0 10px;
+  width: 78px;
+  height: 78px;
 }
 
-.skills-core-orb--sm span {
-  font-size: 0.98rem;
+.skills-core-orb--sm .skills-core-emblem {
+  width: 28px;
 }
 
 .orbit-ring {
