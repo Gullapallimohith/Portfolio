@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { ORBIT_SKILLS, SITE_META } from '../data/portfolioData'
+import { ORBIT_SKILLS } from '../data/portfolioData'
 import { SkillIcon } from './Icons'
 
 function computeOrbitSlots(items, startAngleOffset = -Math.PI / 2) {
@@ -36,7 +36,7 @@ export function SkillsOrbit() {
         <div
           className="skills-orbit-stage"
           role="region"
-          aria-label={`Technologies orbiting ${SITE_META.initials} center`}
+          aria-label="Technologies orbiting center emblem"
         >
           <svg
             className="skills-cosmic-rings"
@@ -73,7 +73,7 @@ export function SkillsOrbit() {
 
           <div className="skills-core" aria-hidden="true">
             <div className="skills-core-orb">
-              <span>{SITE_META.initials}</span>
+              <img src="/orb-emblem.png" alt="" className="skills-core-emblem" />
             </div>
           </div>
 
@@ -145,7 +145,7 @@ export function SkillsOrbit() {
       <div className="skills-mobile-view">
         <div className="skills-mobile-core" aria-hidden="true">
           <div className="skills-core-orb skills-core-orb--sm">
-            <span>{SITE_META.initials}</span>
+            <img src="/orb-emblem.png" alt="" className="skills-core-emblem" />
           </div>
         </div>
 

@@ -22,7 +22,7 @@ export function Navbar() {
         setMenuOpen(false)
       }
     }
-    const desktopQuery = window.matchMedia('(min-width: 820px)')
+    const desktopQuery = window.matchMedia('(min-width: 900px)')
     const onViewportChange = (event) => {
       if (event.matches) {
         setMenuOpen(false)

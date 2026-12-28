@@ -71,6 +71,8 @@ body {
   font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.65;
+  font-variant-ligatures: none;
+  font-feature-settings: 'liga' 0, 'clig' 0;
   color: var(--text-secondary);
   background-color: var(--bg-base);
   -webkit-font-smoothing: antialiased;
@@ -91,6 +93,8 @@ a {
 
 button {
   font-family: inherit;
+  font-variant-ligatures: inherit;
+  font-feature-settings: inherit;
 }
 
 :focus-visible {

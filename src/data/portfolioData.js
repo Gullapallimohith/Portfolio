@@ -8,12 +8,14 @@ export const SITE_META = {
   githubHandle: 'Gullapallimohith',
   linkedinUrl: 'https://www.linkedin.com/in/gullapalli-mohith-387221458/',
   linkedinHandle: 'gullapalli-mohith-387221458',
+  email: 'mohith.gullapalli@gmail.com',
 }
 
 export const NAV_LINKS = [
   { label: 'About', href: '#about' },
   { label: 'Process', href: '#process' },
   { label: 'Skills', href: '#skills' },
+  { label: 'Certifications', href: '#certifications' },
   { label: 'Projects', href: '#projects' },
   { label: 'FAQ', href: '#faq' },
 ]
@@ -132,8 +134,31 @@ export const ORBIT_SKILLS = [
   { id: 'postgresql', name: 'PostgreSQL', category: 'Database', orbit: 'outer' },
   { id: 'mysql', name: 'MySQL', category: 'Database', orbit: 'outer' },
   { id: 'solidity', name: 'Solidity', category: 'Smart Contracts', orbit: 'outer' },
+  { id: 'aws', name: 'AWS', category: 'Cloud', orbit: 'outer' },
+  { id: 'azure', name: 'Azure', category: 'Cloud', orbit: 'outer' },
   { id: 'docker', name: 'Docker', category: 'Tooling', orbit: 'outer' },
   { id: 'git', name: 'Git', category: 'Version Control', orbit: 'outer' },
+]
+
+export const CERTIFICATIONS = [
+  {
+    id: 'aws-saa',
+    code: 'SAA-C03',
+    title: 'AWS Certified Solutions Architect – Associate (SAA-C03)',
+    issuer: 'Amazon Web Services',
+  },
+  {
+    id: 'aws-clf',
+    code: 'CLF-C02',
+    title: 'AWS Certified Cloud Practitioner (CLF-C02)',
+    issuer: 'Amazon Web Services',
+  },
+  {
+    id: 'azure-ai-900',
+    code: 'AI-900',
+    title: 'Microsoft Certified: Azure AI Fundamentals (AI-900)',
+    issuer: 'Microsoft',
+  },
 ]
 
 export const PROJECTS = [

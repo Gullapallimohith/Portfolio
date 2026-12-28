@@ -1,4 +1,5 @@
 import { About } from './components/About'
+import { Certifications } from './components/Certifications'
 import { Contact } from './components/Contact'
 import { Faq } from './components/Faq'
 import { Hero } from './components/Hero'
@@ -21,6 +22,7 @@ function App() {
         <About />
         <Process />
         <WhatIDo />
+        <Certifications />
         <Projects />
         <Faq />
       </main>
