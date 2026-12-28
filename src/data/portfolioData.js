@@ -9,6 +9,8 @@ export const SITE_META = {
   linkedinUrl: 'https://www.linkedin.com/in/gullapalli-mohith-387221458/',
   linkedinHandle: 'gullapalli-mohith-387221458',
   email: 'mohith.gullapalli@gmail.com',
+  resumeUrl: '/Mohith_Gullapalli_Resume.pdf',
+  resumeFileName: 'Mohith_Gullapalli_Resume.pdf',
 }
 
 export const NAV_LINKS = [

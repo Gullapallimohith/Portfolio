@@ -5,6 +5,7 @@ import {
   BrandLogo,
   CheckIcon,
   CopyIcon,
+  DownloadIcon,
   ExternalArrowIcon,
   GitHubIcon,
   LinkedInIcon,
@@ -60,17 +61,28 @@ export function Contact() {
               </p>
             </div>
 
-            <button
-              type="button"
-              onClick={handleCopyEmail}
-              className={`btn-pill btn-pill-sm contact-copy-btn ${
-                copied ? 'btn-pill-white' : 'btn-pill-dark'
-              }`}
-              aria-live="polite"
-            >
-              {copied ? <CheckIcon size={15} /> : <CopyIcon size={15} />}
-              <span>{copied ? 'Copied!' : 'Copy email'}</span>
-            </button>
+            <div className="contact-header-actions">
+              <a
+                href={SITE_META.resumeUrl}
+                download={SITE_META.resumeFileName}
+                className="btn-pill btn-pill-white btn-pill-sm"
+              >
+                <DownloadIcon size={15} />
+                <span>Download Resume</span>
+              </a>
+
+              <button
+                type="button"
+                onClick={handleCopyEmail}
+                className={`btn-pill btn-pill-sm contact-copy-btn ${
+                  copied ? 'btn-pill-white' : 'btn-pill-dark'
+                }`}
+                aria-live="polite"
+              >
+                {copied ? <CheckIcon size={15} /> : <CopyIcon size={15} />}
+                <span>{copied ? 'Copied!' : 'Copy email'}</span>
+              </button>
+            </div>
           </div>
 
           <div className="contact-links">

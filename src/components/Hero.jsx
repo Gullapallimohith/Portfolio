@@ -1,5 +1,5 @@
 import { PROJECTS, SITE_META } from '../data/portfolioData'
-import { ExternalArrowIcon, GitHubIcon } from './Icons'
+import { DownloadIcon, ExternalArrowIcon, GitHubIcon } from './Icons'
 
 export function Hero() {
   return (
@@ -48,6 +48,14 @@ export function Hero() {
           <div className="hero-actions">
             <a href="#projects" className="btn-pill btn-pill-white">
               View Projects
+            </a>
+            <a
+              href={SITE_META.resumeUrl}
+              download={SITE_META.resumeFileName}
+              className="btn-pill btn-pill-dark"
+            >
+              <DownloadIcon size={16} />
+              <span>Download Resume</span>
             </a>
             <a
               href={SITE_META.githubUrl}

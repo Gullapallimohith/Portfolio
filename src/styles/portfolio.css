@@ -1473,6 +1473,13 @@
   color: var(--text-secondary);
 }
 
+.contact-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
 .contact-copy-btn {
   flex-shrink: 0;
 }
