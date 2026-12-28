@@ -141,7 +141,7 @@ export function Contact() {
           <div className="footer-top">
             <a href="#hero" className="footer-brand" aria-label={`${SITE_META.name} — Back to top`}>
               <BrandLogo size={28} />
-              <span>{SITE_META.initials}</span>
+              <span>{SITE_META.brandName}</span>
             </a>
 
             <div className="footer-social-icons">

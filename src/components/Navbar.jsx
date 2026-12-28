@@ -48,7 +48,7 @@ export function Navbar() {
           onClick={closeMenu}
         >
           <BrandLogo size={30} />
-          <span className="navbar-brand-text">{SITE_META.initials}</span>
+          <span className="navbar-brand-text">{SITE_META.brandName}</span>
         </a>
 
         <nav className="navbar-nav" aria-label="Primary navigation">

@@ -1,5 +1,5 @@
 export const SITE_META = {
-  initials: 'GM',
+  brandName: 'Mohith',
   name: 'Mohith Gullapalli',
   role: 'Software Developer',
   university: 'KL University',

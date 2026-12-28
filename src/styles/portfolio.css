@@ -91,7 +91,7 @@
 
 .navbar-pill {
   pointer-events: auto;
-  width: min(920px, 100%);
+  width: min(940px, 100%);
   height: 58px;
   margin-inline: auto;
   padding: 0.42rem 0.55rem 0.42rem 0.85rem;
@@ -115,9 +115,11 @@
 .navbar-brand {
   display: inline-flex;
   align-items: center;
+  flex-shrink: 0;
   gap: 0.6rem;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
   color: var(--text-primary);
 }
 
@@ -202,7 +204,7 @@
 
 .navbar-mobile-drawer {
   pointer-events: auto;
-  width: min(920px, 100%);
+  width: min(940px, 100%);
   margin: 0.65rem auto 0;
   padding: 0.85rem;
   border-radius: var(--radius-xl);
@@ -829,8 +831,9 @@
 
 .skills-core-orb {
   position: relative;
-  width: 108px;
-  height: 108px;
+  width: 118px;
+  height: 118px;
+  padding: 0 12px;
   border-radius: 50%;
   display: grid;
   place-items: center;
@@ -839,20 +842,24 @@
   box-shadow: var(--shadow-orb-silver);
 }
 
-.skills-core-emblem {
-  width: 40px;
-  height: auto;
-  display: block;
-  object-fit: contain;
+.skills-core-orb span {
+  font-family: var(--font-sans);
+  font-size: 1.22rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--text-primary);
 }
 
 .skills-core-orb--sm {
-  width: 78px;
-  height: 78px;
+  width: 94px;
+  height: 94px;
+  padding: 0 10px;
 }
 
-.skills-core-orb--sm .skills-core-emblem {
-  width: 28px;
+.skills-core-orb--sm span {
+  font-size: 0.98rem;
 }
 
 .orbit-ring {
@@ -1568,9 +1575,11 @@
 .footer-brand {
   display: inline-flex;
   align-items: center;
+  flex-shrink: 0;
   gap: 0.65rem;
   font-weight: 700;
-  font-size: 0.96rem;
+  font-size: 0.98rem;
+  white-space: nowrap;
   color: var(--text-primary);
 }
 

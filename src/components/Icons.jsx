@@ -15,21 +15,23 @@ export function BrandLogo({ size = 32 }) {
     )
   }
 
+  const boxWidth = Math.round(size * 2.55)
+
   return (
     <svg
-      width={size}
+      width={boxWidth}
       height={size}
-      viewBox="0 0 48 48"
+      viewBox="0 0 112 44"
       fill="none"
       aria-hidden="true"
       className="brand-mark-svg"
     >
       <defs>
-        <linearGradient id="gm-frame" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+        <linearGradient id="brand-frame" x1="4" y1="4" x2="108" y2="40" gradientUnits="userSpaceOnUse">
           <stop offset="0%" stopColor="#FFFFFF" />
           <stop offset="100%" stopColor="#525252" />
         </linearGradient>
-        <linearGradient id="gm-fill" x1="6" y1="6" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+        <linearGradient id="brand-fill" x1="6" y1="6" x2="106" y2="38" gradientUnits="userSpaceOnUse">
           <stop offset="0%" stopColor="#1E1E1E" />
           <stop offset="100%" stopColor="#0D0D0D" />
         </linearGradient>
@@ -37,27 +39,25 @@ export function BrandLogo({ size = 32 }) {
       <rect
         x="2"
         y="2"
-        width="44"
-        height="44"
+        width="108"
+        height="40"
         rx="12"
-        fill="url(#gm-fill)"
-        stroke="url(#gm-frame)"
+        fill="url(#brand-fill)"
+        stroke="url(#brand-frame)"
         strokeWidth="2"
       />
-      <path
-        d="M21.8 19.3C20.7 17.2 18.8 16 16.5 16C12.8 16 10.4 19.1 10.4 24C10.4 28.9 12.8 32 16.6 32C19.8 32 22.1 29.7 22.2 26.1H17.1"
-        stroke="#FFFFFF"
-        strokeWidth="2.6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M25.6 32V16L31.6 25.5L37.6 16V32"
-        stroke="#B3B3B3"
-        strokeWidth="2.6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
+      <text
+        x="56"
+        y="28"
+        textAnchor="middle"
+        fill="#FFFFFF"
+        fontFamily="Plus Jakarta Sans, sans-serif"
+        fontSize="19"
+        fontWeight="700"
+        letterSpacing="0.02em"
+      >
+        Mohith
+      </text>
     </svg>
   )
 }
